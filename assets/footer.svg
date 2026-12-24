@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="See you at the next commit">
+<style>
+text{font-family:Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif;font-weight:900}
+.mq{animation:mq 18s linear infinite}
+@keyframes mq{to{transform:translateX(-1300px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c"><rect width="1000" height="90"/></clipPath></defs>
+<g clip-path="url(#c)">
+<polygon points="0,18 1000,4 1000,76 0,88" fill="#E60012"/>
+<polygon points="0,30 1000,16 1000,66 0,78" fill="#0B0B0B"/>
+<g transform="rotate(-0.8 500 47)"><g class="mq">
+<text x="0" y="58" font-size="30" fill="#FFFFFF" textLength="1300" lengthAdjust="spacingAndGlyphs">SEE YOU AT THE NEXT COMMIT ★ GIT PUSH --FORCE-WITH-LEASE ★ SHOW YOUR TRUE CODE ★ </text><text x="1300" y="58" font-size="30" fill="#FFFFFF" textLength="1300" lengthAdjust="spacingAndGlyphs">SEE YOU AT THE NEXT COMMIT ★ GIT PUSH --FORCE-WITH-LEASE ★ SHOW YOUR TRUE CODE ★ </text><text x="2600" y="58" font-size="30" fill="#FFFFFF" textLength="1300" lengthAdjust="spacingAndGlyphs">SEE YOU AT THE NEXT COMMIT ★ GIT PUSH --FORCE-WITH-LEASE ★ SHOW YOUR TRUE CODE ★ </text>
+</g></g>
+</g>
+</svg>
