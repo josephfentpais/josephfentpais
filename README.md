@@ -1,3 +1,4 @@
+<!-- Profile README: assets in ./assets are generated SVGs -->
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="Joseph Fuentes — Full-stack developer">
