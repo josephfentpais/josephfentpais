@@ -1,28 +1,38 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Joseph Fuentes — full-stack developer">
-</picture>
+<div align="center">
 
-<br>
+<img src="assets/header.svg" width="100%" alt="Joseph Fuentes — full-stack developer">
 
-Hola, soy **Joseph** — desarrollador full-stack en Manresa.
-Trabajo en plataformas de e-commerce: APIs en Python y Django, storefronts en Next.js
-e integraciones que mantienen los datos en orden.
+</div>
 
-<br>
+### `> BRIEFING`
 
-**stack**&nbsp;&nbsp;
-<sub>python · django · graphql · typescript · next.js · react · postgresql · celery · docker</sub>
+Hola, soy **Joseph**, desarrollador full-stack en Manresa (Barcelona).
+Trabajo en plataformas de e-commerce: APIs en **Python / Django + GraphQL**, storefronts en
+**Next.js**, tareas asíncronas con **Celery** e integraciones con ERP que mantienen el catálogo en orden.
 
-**ahora**&nbsp;&nbsp;
-<sub>e-commerce multimarca · sincronización con ERP · herramientas internas</sub>
+<div align="center">
 
-**me interesa**&nbsp;&nbsp;
-<sub>interfaces sencillas · código legible · automatizar lo repetitivo</sub>
+<img src="assets/stats.svg" width="100%" alt="Actividad en GitHub: contribuciones, rachas y mapa de calor de los últimos 6 meses">
 
-<br>
+<img src="assets/loadout.svg" width="100%" alt="Loadout: Python, Django, GraphQL, PostgreSQL, Celery, TypeScript, Next.js, React, Docker, Linux">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" width="100%" alt="">
-</picture>
+</div>
+
+### `> MISSION LOG`
+
+| Estado | Misión | Equipo |
+|:---:|---|---|
+| 🟥 en curso | E-commerce multimarca sobre Saleor | Django · GraphQL · Next.js |
+| 🟥 en curso | Sincronización de catálogo con ERP | Python · Celery |
+| ⬛ activa | CRM y rankings internos | TypeScript · React |
+
+### `> COMMS`
+
+<a href="https://github.com/josephfentpais"><img src="https://img.shields.io/badge/github-josephfentpais-C62F34?style=flat-square&logo=github&logoColor=F2E3D5&labelColor=120A0B" alt="GitHub"></a>
+<img src="https://komarev.com/ghpvc/?username=josephfentpais&style=flat-square&color=C62F34&label=VISITS" alt="Visitas al perfil">
+
+<div align="center">
+
+<img src="assets/footer.svg" width="100%" alt="End of transmission">
+
+</div>
